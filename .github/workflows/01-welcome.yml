@@ -17,5 +17,5 @@ jobs:
           echo "팀: DevOps"
           echo "Runner OS: Linux"
 
-      - name: 환영 인사 마무
+      - name: 환영 인사 마무리
         run: echo "=== 행운을 빕니다! ==="
